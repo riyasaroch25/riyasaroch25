@@ -1,25 +1,33 @@
-<img align="middle" src="./cosmos.svg" width="100%" alt="Riya Saroch · Software Developer · Engineer · Explorer · A universe of ideas, engineered into reality. · Flight Log · I’m Riya. I like following a problem across layers of software. For SUTRA, I built screens that help investigators trace employee access and payments. In KernelCraft, I used C++ and custom data structures to simulate an operating system. · Earth at night from the International Space Station · Pixel art of a coder in headphones with a sleeping cat and floating coffee. · My Technological Constellation · Python, React, SQL, PostgreSQL, JavaScript, C++, HTML  ·  CSS  ·  Tailwind CSS, C  ·  Data Structures, MySQL  ·  MongoDB  ·  Firebase  ·  Supabase, Claude Code  ·  Codex">
+![Riya the Voyager — Beyond the Reef](./reef-cover.png)
 
-<details><summary><img align="middle" width="94%" src="./chapter-3.svg" alt="The Mission Archive · Click to explore six projects"></summary><a href="https://github.com/rokadepiyush49-rgb/HackMatrix-Hackathon"><img align="middle" src="./mission-1.svg" width="100%" alt="SUTRA  /  HackMatrix · Frontend screens for financial investigations"></a><a href="https://github.com/riyasaroch25/KernelCraft"><img align="middle" src="./mission-2.svg" width="100%" alt="KernelCraft · Operating system simulator built in C++"></a><a href="https://github.com/riyasaroch25/Oil_spill"><img align="middle" src="./mission-3.svg" width="100%" alt="AEGIS-SPILL · Tracing marine oil spills with satellite imagery"></a><img align="middle" src="./mission-4.svg" width="100%" alt="Orbit · Repository link unavailable"><a href="https://github.com/riyasaroch25/OsdagBridge"><img align="middle" src="./mission-5.svg" width="100%" alt="OsdagBridge · Bridge analysis and design in Python"></a><a href="https://github.com/riyasaroch25/DataTrust"><img align="middle" src="./mission-6.svg" width="100%" alt="DataTrust · Data quality monitoring and schema drift alerts"></a>
+[Download Beyond the Reef](https://github.com/riyasaroch25/riyasaroch25/raw/refs/heads/main/Voyager.html) · Open the downloaded HTML file in a browser to sail to all six islands.
 
-</details>
+<img align="left" width="280" src="./portrait.png" alt="Baby Moana seated with a flower crown">
 
-<img align="middle" src="./chapter-4.svg" width="100%" alt="GitHub Activity"><a href="https://github.com/riyasaroch25"><img align="middle" width="100%" src="./activity.svg" alt="Spaceship collecting daily contributions on my GitHub calendar"></a>
+## Hi, I’m Riya.
 
-<details><summary><img align="middle" width="94%" src="./portal.svg" alt="Enter the Event Horizon to reveal a quote"></summary>
+I build software, from the screens you see to the systems underneath. On SUTRA, I worked on the frontend for financial investigations. For KernelCraft, I built an operating system simulator in C++.
 
-<img align="middle" width="100%" src="./secret.svg" alt="I’m still writing my little corner of the universe.">
+[LinkedIn](https://www.linkedin.com/in/riya-devi-2b019043a/) · [Email](mailto:riyasaroch26@gmail.com)
 
-</details>
+<br clear="all">
 
-<img align="middle" width="100%" src="./signal.svg" alt="Establish communication"><a href="https://github.com/riyasaroch25"><img align="middle" width="100%" src="./github.svg" alt="GitHub · @riyasaroch25"></a><a href="https://www.linkedin.com/in/riya-devi-2b019043a/"><img align="middle" width="100%" src="./linkedin.svg" alt="LinkedIn · www.linkedin.com/in/riya-devi-2b019043a"></a><a href="mailto:riyasaroch26@gmail.com"><img align="middle" width="100%" src="./email.svg" alt="Email · riyasaroch26@gmail.com"></a><img align="middle" width="100%" src="./finale.svg" alt="The Universe Is Still Expanding">
+## My inventory
 
-<details><summary>Image credits</summary>
+- **Web** · HTML, CSS, JavaScript, React, Tailwind CSS
+- **Core** · C, C++, Python, SQL, Data Structures
+- **Data** · MySQL, MongoDB, PostgreSQL, Firebase, Supabase
+- **Tools** · Claude Code, Codex
 
-<p><a href="https://images.nasa.gov/details/PIA16884">PIA16884</a> · NASA/CXC/JPL-Caltech/STScI</p>
-<p><a href="https://images.nasa.gov/details/iss040e090540">iss040e090540</a> · NASA/Reid Wiseman</p>
-<p><a href="https://images.nasa.gov/details/PIA11141">PIA11141</a> · NASA/JPL/Space Science Institute</p>
-<p><a href="https://images.nasa.gov/details/PIA03654">PIA03654</a> · NASA/JPL-Caltech</p>
-<p><a href="https://images.nasa.gov/details/PIA12348">PIA12348</a> · NASA/JPL-Caltech/ESA/CXC/STScI</p>
-<p><a href="https://images.nasa.gov/details/PIA17172">PIA17172</a> · NASA/JPL-Caltech/SSI</p>
-<p>Images cropped and color graded for this profile.</p></details>
+## Island directory
+
+- [SUTRA](https://github.com/rokadepiyush49-rgb/HackMatrix-Hackathon) · Frontend for financial investigations
+- [KernelCraft](https://github.com/riyasaroch25/KernelCraft) · Operating system simulator in C++
+- [AEGIS-SPILL](https://github.com/riyasaroch25/Oil_spill) · Marine oil spill attribution
+- [Orbit](https://github.com/aditya-p02/orbit) · Wi-Fi and Bluetooth intrusion detection
+- [OsdagBridge](https://github.com/riyasaroch25/OsdagBridge) · Bridge analysis and design
+- [DataTrust](https://github.com/riyasaroch25/DataTrust) · Data quality monitoring
+
+> I’m still writing my little corner of the universe.
+
+[Portrait reference (AI-edited)](https://www.etsy.com/listing/1877893699/)
